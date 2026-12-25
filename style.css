@@ -170,4 +170,42 @@ h2 {
     font-size: 15px;
     line-height: 1.5;
     color: rgb(95, 95, 85);
+}.d10 {
+    background: rgb(133, 180, 157);
+    padding: 35px 30px;
 }
+
+.d10 h2 {
+    color: rgb(255, 253, 239);
+}
+
+.d11 {
+    max-width: 1100px;
+    margin: auto;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    justify-content: center;
+}
+
+.c4 {
+    background: rgb(255, 253, 239);
+    border-radius: 10px;
+    min-height: 60px;
+    width: 200px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.3s;
+}
+
+.c4:hover {
+    transform: translateY(-3px);
+}
+
+.c4 p {
+    font-size: 14px;
+    margin-bottom: 4px;
+}
+
