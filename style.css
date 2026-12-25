@@ -209,3 +209,111 @@ h2 {
     margin-bottom: 4px;
 }
 
+.d12 {
+    max-width: 1200px;
+    margin: auto;
+    padding: 40px 30px;
+}
+
+.d12 h2 {
+    text-align: center;
+    font-size: 25px;
+    margin-bottom: 25px;
+}
+
+.tb1 {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+}
+
+.tb1 td {
+    padding: 13px 10px;
+    border-bottom: 1px solid rgb(225, 224, 210);
+}
+
+.tb1 td:last-child {
+    text-align: center;
+}
+
+.tb1 tr {
+    transition: 0.25s;
+}
+
+.tb1:hover tr {
+    background: rgb(239, 199, 132);
+}
+
+
+.d14 {
+    padding: 0 30px 45px;
+    display: flex;
+    
+    gap: 20px;
+    align-items: center;
+}
+
+.d15 {
+    height: 230px;
+    overflow: hidden;
+    border-radius: 13px;
+}
+
+.i7 {
+    width: 590px;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s;
+}
+
+.i7:hover {
+    transform: scale(1.05);
+}
+
+.d16 h2 {
+    text-align: left;
+    margin-bottom: 15px;
+}
+
+.f1 {
+    display: flex;
+    flex-direction: column;
+    width: 580px;
+    gap: 10px;
+}
+
+.f1 input,
+.f1 textarea {
+    width: 100%;
+    padding: 10px;
+    background: rgb(255, 255, 255);
+    border: 1px solid rgb(211, 211, 194);
+    border-radius: 10px;
+    outline: none;
+    font-size: 13px;
+}
+
+.f1 input:focus,
+.f1 textarea:focus {
+    border-color: rgb(91, 145, 119);
+}
+
+.f1 textarea {
+    min-height: 65px;
+}
+
+.f1 button {
+    width: 110px;
+    padding: 10px;
+    background: rgb(30, 66, 57);
+    color: rgb(255, 255, 255);
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.f1 button:hover {
+    background: rgb(65, 111, 91);
+}
+
