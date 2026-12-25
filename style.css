@@ -317,3 +317,27 @@ h2 {
     background: rgb(65, 111, 91);
 }
 
+.d17 {
+    background: rgb(28, 61, 53);
+    color: rgb(255, 253, 239);
+    padding: 25px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 13px;
+}
+
+.d18 {
+    display: flex;
+    gap: 15px;
+}
+
+.d18 a {
+    color: rgb(220, 190, 143);
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.d18 a:hover {
+    color: rgb(255, 255, 255);
+}
